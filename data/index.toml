@@ -1,0 +1,64 @@
+generated_at = 2026-12-17 14:04:57+05:30
+timezone = "Asia/Kolkata"
+latest_day = 2026-12-16
+weeks = [
+    "2026-W51",
+    "2026-W50",
+]
+months = [
+    "2026-12",
+]
+
+[repos]
+dristi-be = "https://github.com/pucardotorg/dristi-be"
+dristi-fe-develop = "https://github.com/pucardotorg/dristi-fe-develop"
+
+[kinds.code]
+emoji = "💻"
+label = "Code"
+description = "Commits that change code"
+
+[kinds.pr]
+emoji = "🔀"
+label = "Pull requests"
+description = "Pull requests opened"
+
+[kinds.prd]
+emoji = "🧭"
+label = "PRD"
+description = "Commits to PRDs, or PRD-labelled issues/PRs"
+
+[kinds.spec]
+emoji = "📐"
+label = "Spec"
+description = "Commits to specs/design docs, or spec-labelled issues/PRs"
+
+[kinds.doc]
+emoji = "📖"
+label = "Docs"
+description = "Commits to documentation"
+
+[kinds.issue]
+emoji = "🐛"
+label = "Issues"
+description = "Issues opened"
+
+[kinds.response]
+emoji = "💬"
+label = "Responses"
+description = "Comments on other people's issues and PRs"
+
+[kinds.review]
+emoji = "👀"
+label = "Reviews"
+description = "Pull request reviews submitted"
+
+[kinds.maintenance]
+emoji = "🚧"
+label = "Maintenance"
+description = "PRs merged and others' issues closed"
+
+[kinds.support]
+emoji = "🤝"
+label = "Support"
+description = "Added by hand in config.toml"
