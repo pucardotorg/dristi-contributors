@@ -2,7 +2,7 @@ name: Contributors
 
 on:
   schedule:
-    - cron: "43 20 * * 0"   # Sunday 20:43 UTC = Monday 02:13 IST
+    - cron: "43 20 * * 0" # Sunday 20:43 UTC = Monday 02:13 IST
   workflow_dispatch:
     inputs:
       since:
@@ -13,7 +13,7 @@ on:
         required: false
 
 permissions:
-  contents: write   # commit data/
+  contents: write # commit data/
   pages: write
   id-token: write
 
@@ -55,15 +55,6 @@ jobs:
             git push
           fi
 
-  deploy:
-    needs: collect
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-
       - name: Assemble site
         run: |
           mkdir -p _site
@@ -74,5 +65,12 @@ jobs:
         with:
           path: _site
 
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
