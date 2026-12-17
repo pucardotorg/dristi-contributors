@@ -55,6 +55,15 @@ jobs:
             git push
           fi
 
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
       - name: Assemble site
         run: |
           mkdir -p _site
@@ -65,12 +74,5 @@ jobs:
         with:
           path: _site
 
-  deploy:
-    needs: collect
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
