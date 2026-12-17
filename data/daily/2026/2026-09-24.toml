@@ -1,0 +1,26 @@
+date = 2026-09-24
+timezone = "Asia/Kolkata"
+
+[contributors.abbaspeppo.dristi-be]
+spec = 1
+
+[contributors.abdul-abbas-alam.dristi-be]
+code = 1
+
+[contributors.abhiramrajilan.dristi-fe-develop]
+code = 6
+
+[contributors.devratdave.dristi-be]
+response = 1
+
+[contributors.Mohitkhetrapal1234.dristi-fe-develop]
+code = 32
+
+[contributors.thejeshgn.dristi-be]
+spec = 1
+code = 1
+doc = 1
+pr = 3
+maintenance = 1
+review = 1
+response = 5

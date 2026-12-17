@@ -2,25 +2,64 @@ period = "week"
 key = "2026-W40"
 start = 2026-09-28
 end = 2026-10-04
-days_collected = 4
+days_collected = 7
 
 [totals]
-pr = 4
-spec = 4
-issue = 6
+code = 9
+pr = 7
+spec = 6
+doc = 1
+issue = 10
+response = 2
+review = 7
+maintenance = 12
+
+[contributors.thejeshgn]
+total = 17
+first_seen = 2026-09-28
+last_seen = 2026-09-30
+
+[contributors.thejeshgn.kinds]
+issue = 3
+response = 2
+review = 3
+maintenance = 9
+
+[contributors.thejeshgn.repos.dristi-be]
+issue = 3
+response = 2
+review = 3
+maintenance = 9
 
 [contributors.abdul-abbas-alam]
-total = 7
-first_seen = 2026-10-01
+total = 14
+first_seen = 2026-09-28
 last_seen = 2026-10-02
 
 [contributors.abdul-abbas-alam.kinds]
-pr = 3
+code = 2
+pr = 4
 spec = 4
+review = 4
 
 [contributors.abdul-abbas-alam.repos.dristi-be]
-pr = 3
+code = 2
+pr = 4
 spec = 4
+review = 4
+
+[contributors.abbaspeppo]
+total = 7
+first_seen = 2026-09-29
+last_seen = 2026-09-30
+
+[contributors.abbaspeppo.kinds]
+code = 5
+spec = 2
+
+[contributors.abbaspeppo.repos.dristi-be]
+code = 5
+spec = 2
 
 [contributors.nishika26]
 total = 6
@@ -32,6 +71,47 @@ issue = 6
 
 [contributors.nishika26.repos.dristi-be]
 issue = 6
+
+[contributors.devratdave]
+total = 5
+first_seen = 2026-09-28
+last_seen = 2026-09-28
+
+[contributors.devratdave.kinds]
+pr = 1
+issue = 1
+maintenance = 3
+
+[contributors.devratdave.repos.dristi-be]
+pr = 1
+issue = 1
+maintenance = 3
+
+[contributors.poojaatpucar]
+total = 3
+first_seen = 2026-09-30
+last_seen = 2026-09-30
+
+[contributors.poojaatpucar.kinds]
+code = 1
+pr = 1
+doc = 1
+
+[contributors.poojaatpucar.repos.dristi-be]
+code = 1
+pr = 1
+doc = 1
+
+[contributors.Mohitkhetrapal1234]
+total = 1
+first_seen = 2026-09-29
+last_seen = 2026-09-29
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 1
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 1
 
 [contributors.twiddlededoo]
 total = 1

@@ -1,0 +1,145 @@
+period = "week"
+key = "2026-W39"
+start = 2026-09-21
+end = 2026-09-27
+days_collected = 7
+
+[totals]
+code = 97
+pr = 12
+spec = 10
+doc = 3
+issue = 4
+response = 14
+review = 31
+maintenance = 8
+
+[contributors.Mohitkhetrapal1234]
+total = 54
+first_seen = 2026-09-21
+last_seen = 2026-09-24
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 54
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 54
+
+[contributors.thejeshgn]
+total = 33
+first_seen = 2026-09-21
+last_seen = 2026-09-24
+
+[contributors.thejeshgn.kinds]
+code = 2
+pr = 4
+spec = 1
+doc = 1
+issue = 2
+response = 9
+review = 7
+maintenance = 7
+
+[contributors.thejeshgn.repos.dristi-be]
+code = 2
+pr = 4
+spec = 1
+doc = 1
+issue = 2
+response = 9
+review = 7
+maintenance = 7
+
+[contributors.abdul-abbas-alam]
+total = 30
+first_seen = 2026-09-21
+last_seen = 2026-09-24
+
+[contributors.abdul-abbas-alam.kinds]
+code = 1
+pr = 3
+issue = 1
+response = 3
+review = 22
+
+[contributors.abdul-abbas-alam.repos.dristi-be]
+code = 1
+pr = 3
+issue = 1
+response = 3
+review = 22
+
+[contributors.abhiramrajilan]
+total = 27
+first_seen = 2026-09-23
+last_seen = 2026-09-25
+
+[contributors.abhiramrajilan.kinds]
+code = 27
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 27
+
+[contributors.nishika26]
+total = 14
+first_seen = 2026-09-21
+last_seen = 2026-09-23
+
+[contributors.nishika26.kinds]
+code = 7
+pr = 1
+spec = 3
+issue = 1
+review = 2
+
+[contributors.nishika26.repos.dristi-be]
+code = 7
+pr = 1
+spec = 3
+issue = 1
+review = 2
+
+[contributors.devratdave]
+total = 9
+first_seen = 2026-09-21
+last_seen = 2026-09-24
+
+[contributors.devratdave.kinds]
+code = 4
+pr = 2
+doc = 2
+response = 1
+
+[contributors.devratdave.repos.dristi-be]
+code = 4
+pr = 2
+doc = 2
+response = 1
+
+[contributors.abbaspeppo]
+total = 6
+first_seen = 2026-09-22
+last_seen = 2026-09-24
+
+[contributors.abbaspeppo.kinds]
+spec = 6
+
+[contributors.abbaspeppo.repos.dristi-be]
+spec = 6
+
+[contributors.poojaatpucar]
+total = 6
+first_seen = 2026-09-22
+last_seen = 2026-09-23
+
+[contributors.poojaatpucar.kinds]
+code = 2
+pr = 2
+response = 1
+maintenance = 1
+
+[contributors.poojaatpucar.repos.dristi-be]
+code = 2
+pr = 2
+response = 1
+maintenance = 1

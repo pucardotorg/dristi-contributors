@@ -1,0 +1,69 @@
+period = "week"
+key = "2026-W35"
+start = 2026-08-24
+end = 2026-08-30
+days_collected = 7
+
+[totals]
+code = 84
+pr = 1
+spec = 6
+doc = 12
+
+[contributors.abhiramrajilan]
+total = 57
+first_seen = 2026-08-24
+last_seen = 2026-08-29
+
+[contributors.abhiramrajilan.kinds]
+code = 50
+spec = 3
+doc = 4
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 50
+spec = 3
+doc = 4
+
+[contributors.Mohitkhetrapal1234]
+total = 21
+first_seen = 2026-08-26
+last_seen = 2026-08-28
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 21
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 21
+
+[contributors.thejeshgn]
+total = 16
+first_seen = 2026-08-27
+last_seen = 2026-08-30
+
+[contributors.thejeshgn.kinds]
+code = 8
+pr = 1
+spec = 1
+doc = 6
+
+[contributors.thejeshgn.repos.dristi-be]
+code = 8
+pr = 1
+spec = 1
+doc = 6
+
+[contributors.neer-ideasbeforenoon]
+total = 9
+first_seen = 2026-08-25
+last_seen = 2026-08-26
+
+[contributors.neer-ideasbeforenoon.kinds]
+code = 5
+spec = 2
+doc = 2
+
+[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
+code = 5
+spec = 2
+doc = 2

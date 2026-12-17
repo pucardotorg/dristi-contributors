@@ -1,0 +1,16 @@
+date = 2026-09-28
+timezone = "Asia/Kolkata"
+
+[contributors.abdul-abbas-alam.dristi-be]
+review = 2
+
+[contributors.devratdave.dristi-be]
+pr = 1
+issue = 1
+maintenance = 3
+
+[contributors.thejeshgn.dristi-be]
+issue = 3
+maintenance = 7
+review = 3
+response = 2

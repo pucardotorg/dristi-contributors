@@ -1,0 +1,185 @@
+period = "month"
+key = "2026-09"
+start = 2026-09-01
+end = 2026-09-30
+days_collected = 30
+
+[totals]
+code = 354
+pr = 38
+prd = 1
+spec = 97
+doc = 30
+issue = 36
+response = 19
+review = 48
+maintenance = 35
+
+[contributors.abhiramrajilan]
+total = 178
+first_seen = 2026-09-04
+last_seen = 2026-09-25
+
+[contributors.abhiramrajilan.kinds]
+code = 126
+prd = 1
+spec = 43
+doc = 8
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 126
+prd = 1
+spec = 43
+doc = 8
+
+[contributors.thejeshgn]
+total = 159
+first_seen = 2026-09-04
+last_seen = 2026-09-30
+
+[contributors.thejeshgn.kinds]
+code = 28
+pr = 14
+spec = 21
+doc = 7
+issue = 29
+response = 13
+review = 16
+maintenance = 31
+
+[contributors.thejeshgn.repos.dristi-be]
+code = 28
+pr = 14
+spec = 21
+doc = 7
+issue = 29
+response = 13
+review = 16
+maintenance = 31
+
+[contributors.Mohitkhetrapal1234]
+total = 143
+first_seen = 2026-09-01
+last_seen = 2026-09-29
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 140
+spec = 3
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 140
+spec = 3
+
+[contributors.abdul-abbas-alam]
+total = 46
+first_seen = 2026-09-08
+last_seen = 2026-09-30
+
+[contributors.abdul-abbas-alam.kinds]
+code = 3
+pr = 10
+spec = 2
+issue = 1
+response = 4
+review = 26
+
+[contributors.abdul-abbas-alam.repos.dristi-be]
+code = 3
+pr = 10
+spec = 2
+issue = 1
+response = 4
+review = 26
+
+[contributors.neer-ideasbeforenoon]
+total = 39
+first_seen = 2026-09-03
+last_seen = 2026-09-15
+
+[contributors.neer-ideasbeforenoon.kinds]
+code = 22
+spec = 9
+doc = 8
+
+[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
+code = 22
+spec = 9
+doc = 8
+
+[contributors.devratdave]
+total = 28
+first_seen = 2026-09-11
+last_seen = 2026-09-28
+
+[contributors.devratdave.kinds]
+code = 8
+pr = 7
+spec = 5
+doc = 3
+issue = 1
+response = 1
+maintenance = 3
+
+[contributors.devratdave.repos.dristi-be]
+code = 8
+pr = 7
+spec = 5
+doc = 3
+issue = 1
+response = 1
+maintenance = 3
+
+[contributors.nishika26]
+total = 26
+first_seen = 2026-09-10
+last_seen = 2026-09-23
+
+[contributors.nishika26.kinds]
+code = 7
+pr = 3
+spec = 3
+doc = 3
+issue = 4
+review = 6
+
+[contributors.nishika26.repos.dristi-be]
+code = 7
+pr = 3
+spec = 3
+doc = 3
+issue = 4
+review = 6
+
+[contributors.poojaatpucar]
+total = 20
+first_seen = 2026-09-16
+last_seen = 2026-09-30
+
+[contributors.poojaatpucar.kinds]
+code = 12
+pr = 4
+doc = 1
+issue = 1
+response = 1
+maintenance = 1
+
+[contributors.poojaatpucar.repos.dristi-be]
+code = 12
+pr = 4
+doc = 1
+issue = 1
+response = 1
+maintenance = 1
+
+[contributors.abbaspeppo]
+total = 19
+first_seen = 2026-09-08
+last_seen = 2026-09-30
+
+[contributors.abbaspeppo.kinds]
+code = 8
+spec = 11
+
+[contributors.abbaspeppo.repos.dristi-be]
+code = 8
+spec = 11

@@ -1,0 +1,28 @@
+period = "week"
+key = "2026-W31"
+start = 2026-07-27
+end = 2026-08-02
+days_collected = 2
+
+[totals]
+code = 4
+prd = 3
+spec = 4
+doc = 6
+
+[contributors.neer-ideasbeforenoon]
+total = 17
+first_seen = 2026-08-01
+last_seen = 2026-08-02
+
+[contributors.neer-ideasbeforenoon.kinds]
+code = 4
+prd = 3
+spec = 4
+doc = 6
+
+[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
+code = 4
+prd = 3
+spec = 4
+doc = 6

@@ -1,0 +1,10 @@
+date = 2026-08-25
+timezone = "Asia/Kolkata"
+
+[contributors.abhiramrajilan.dristi-fe-develop]
+code = 6
+
+[contributors.neer-ideasbeforenoon.dristi-fe-develop]
+code = 2
+spec = 1
+doc = 1

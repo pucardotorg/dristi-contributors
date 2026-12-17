@@ -1,0 +1,75 @@
+period = "month"
+key = "2026-08"
+start = 2026-08-01
+end = 2026-08-31
+days_collected = 31
+
+[totals]
+code = 143
+pr = 2
+prd = 3
+spec = 50
+doc = 34
+maintenance = 2
+
+[contributors.abhiramrajilan]
+total = 140
+first_seen = 2026-08-17
+last_seen = 2026-08-31
+
+[contributors.abhiramrajilan.kinds]
+code = 90
+spec = 36
+doc = 14
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 90
+spec = 36
+doc = 14
+
+[contributors.neer-ideasbeforenoon]
+total = 46
+first_seen = 2026-08-01
+last_seen = 2026-08-31
+
+[contributors.neer-ideasbeforenoon.kinds]
+code = 17
+prd = 3
+spec = 12
+doc = 14
+
+[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
+code = 17
+prd = 3
+spec = 12
+doc = 14
+
+[contributors.Mohitkhetrapal1234]
+total = 28
+first_seen = 2026-08-21
+last_seen = 2026-08-31
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 28
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 28
+
+[contributors.thejeshgn]
+total = 20
+first_seen = 2026-08-27
+last_seen = 2026-08-31
+
+[contributors.thejeshgn.kinds]
+code = 8
+pr = 2
+spec = 2
+doc = 6
+maintenance = 2
+
+[contributors.thejeshgn.repos.dristi-be]
+code = 8
+pr = 2
+spec = 2
+doc = 6
+maintenance = 2

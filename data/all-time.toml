@@ -1,44 +1,44 @@
 period = "all"
 key = "all-time"
-start = 2026-10-01
+start = 2026-08-01
 end = 2026-12-16
-days_collected = 77
+days_collected = 138
 
 [totals]
-code = 897
-pr = 246
-prd = 7
-spec = 353
-doc = 195
-issue = 350
-response = 162
-review = 399
-maintenance = 318
+code = 1394
+pr = 286
+prd = 11
+spec = 500
+doc = 259
+issue = 386
+response = 181
+review = 447
+maintenance = 355
 
 [contributors.thejeshgn]
-total = 527
-first_seen = 2026-10-05
+total = 706
+first_seen = 2026-08-27
 last_seen = 2026-12-16
 
 [contributors.thejeshgn.kinds]
-code = 13
-pr = 19
-spec = 22
-doc = 17
-issue = 131
-response = 40
-review = 18
-maintenance = 267
+code = 49
+pr = 35
+spec = 45
+doc = 30
+issue = 160
+response = 53
+review = 34
+maintenance = 300
 
 [contributors.thejeshgn.repos.dristi-be]
-code = 10
-pr = 14
-spec = 22
-doc = 14
-issue = 114
-response = 33
-review = 15
-maintenance = 199
+code = 46
+pr = 30
+spec = 45
+doc = 27
+issue = 143
+response = 46
+review = 31
+maintenance = 232
 
 [contributors.thejeshgn.repos.dristi-fe-develop]
 code = 3
@@ -50,29 +50,29 @@ review = 3
 maintenance = 68
 
 [contributors.nishika26]
-total = 426
-first_seen = 2026-10-01
+total = 452
+first_seen = 2026-09-10
 last_seen = 2026-12-16
 
 [contributors.nishika26.kinds]
-code = 96
-pr = 42
+code = 103
+pr = 45
 prd = 2
-spec = 44
-doc = 31
-issue = 74
+spec = 47
+doc = 34
+issue = 78
 response = 53
-review = 65
+review = 71
 maintenance = 19
 
 [contributors.nishika26.repos.dristi-be]
-code = 55
-pr = 23
-spec = 41
-doc = 16
-issue = 49
+code = 62
+pr = 26
+spec = 44
+doc = 19
+issue = 53
 response = 32
-review = 25
+review = 31
 maintenance = 10
 
 [contributors.nishika26.repos.dristi-fe-develop]
@@ -86,30 +86,55 @@ response = 21
 review = 40
 maintenance = 9
 
+[contributors.abhiramrajilan]
+total = 438
+first_seen = 2026-08-17
+last_seen = 2026-12-16
+
+[contributors.abhiramrajilan.kinds]
+code = 305
+pr = 14
+prd = 3
+spec = 84
+doc = 25
+response = 4
+maintenance = 3
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 305
+pr = 14
+prd = 3
+spec = 84
+doc = 25
+response = 4
+maintenance = 3
+
 [contributors.poojaatpucar]
-total = 396
-first_seen = 2026-10-06
+total = 416
+first_seen = 2026-09-16
 last_seen = 2026-12-15
 
 [contributors.poojaatpucar.kinds]
-code = 153
-pr = 41
+code = 165
+pr = 45
 prd = 1
 spec = 82
-doc = 29
-issue = 40
-response = 6
+doc = 30
+issue = 41
+response = 7
 review = 44
+maintenance = 1
 
 [contributors.poojaatpucar.repos.dristi-be]
-code = 150
-pr = 39
+code = 162
+pr = 43
 prd = 1
 spec = 82
-doc = 27
-issue = 37
-response = 6
+doc = 28
+issue = 38
+response = 7
 review = 44
+maintenance = 1
 
 [contributors.poojaatpucar.repos.dristi-fe-develop]
 code = 3
@@ -118,28 +143,28 @@ doc = 2
 issue = 3
 
 [contributors.abdul-abbas-alam]
-total = 364
-first_seen = 2026-10-01
+total = 410
+first_seen = 2026-09-08
 last_seen = 2026-12-16
 
 [contributors.abdul-abbas-alam.kinds]
-code = 55
-pr = 34
-spec = 58
+code = 58
+pr = 44
+spec = 60
 doc = 21
-issue = 33
-response = 13
-review = 145
+issue = 34
+response = 17
+review = 171
 maintenance = 5
 
 [contributors.abdul-abbas-alam.repos.dristi-be]
-code = 54
-pr = 33
-spec = 58
+code = 57
+pr = 43
+spec = 60
 doc = 21
-issue = 32
-response = 13
-review = 144
+issue = 33
+response = 17
+review = 170
 maintenance = 5
 
 [contributors.abdul-abbas-alam.repos.dristi-fe-develop]
@@ -149,35 +174,50 @@ issue = 1
 review = 1
 
 [contributors.devratdave]
-total = 312
-first_seen = 2026-10-05
+total = 340
+first_seen = 2026-09-11
 last_seen = 2026-12-16
 
 [contributors.devratdave.kinds]
-code = 93
-pr = 30
-spec = 61
-doc = 26
-issue = 23
-response = 5
+code = 101
+pr = 37
+spec = 66
+doc = 29
+issue = 24
+response = 6
 review = 72
-maintenance = 2
+maintenance = 5
 
 [contributors.devratdave.repos.dristi-be]
-code = 90
-pr = 28
-spec = 61
-doc = 24
-issue = 22
-response = 5
+code = 98
+pr = 35
+spec = 66
+doc = 27
+issue = 23
+response = 6
 review = 72
-maintenance = 2
+maintenance = 5
 
 [contributors.devratdave.repos.dristi-fe-develop]
 code = 3
 pr = 2
 doc = 2
 issue = 1
+
+[contributors.Mohitkhetrapal1234]
+total = 321
+first_seen = 2026-08-21
+last_seen = 2026-10-30
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 282
+spec = 25
+doc = 14
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 282
+spec = 25
+doc = 14
 
 [contributors.ashishbeehyv]
 total = 159
@@ -208,43 +248,26 @@ response = 3
 review = 8
 maintenance = 8
 
-[contributors.Mohitkhetrapal1234]
-total = 150
-first_seen = 2026-10-05
-last_seen = 2026-10-30
-
-[contributors.Mohitkhetrapal1234.kinds]
-code = 114
-spec = 22
-doc = 14
-
-[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
-code = 114
-spec = 22
-doc = 14
-
-[contributors.abhiramrajilan]
-total = 120
-first_seen = 2026-10-06
+[contributors.neer-ideasbeforenoon]
+total = 156
+first_seen = 2026-08-01
 last_seen = 2026-12-16
 
-[contributors.abhiramrajilan.kinds]
-code = 89
-pr = 14
-prd = 2
-spec = 5
-doc = 3
-response = 4
-maintenance = 3
+[contributors.neer-ideasbeforenoon.kinds]
+code = 80
+pr = 5
+prd = 3
+spec = 44
+doc = 22
+maintenance = 2
 
-[contributors.abhiramrajilan.repos.dristi-fe-develop]
-code = 89
-pr = 14
-prd = 2
-spec = 5
-doc = 3
-response = 4
-maintenance = 3
+[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
+code = 80
+pr = 5
+prd = 3
+spec = 44
+doc = 22
+maintenance = 2
 
 [contributors.varun-heman]
 total = 95
@@ -329,23 +352,6 @@ issue = 2
 response = 11
 review = 10
 
-[contributors.neer-ideasbeforenoon]
-total = 71
-first_seen = 2026-10-06
-last_seen = 2026-12-16
-
-[contributors.neer-ideasbeforenoon.kinds]
-code = 41
-pr = 5
-spec = 23
-maintenance = 2
-
-[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
-code = 41
-pr = 5
-spec = 23
-maintenance = 2
-
 [contributors.mohitkhetrapalwork]
 total = 22
 first_seen = 2026-11-30
@@ -358,6 +364,19 @@ maintenance = 11
 [contributors.mohitkhetrapalwork.repos.dristi-fe-develop]
 pr = 11
 maintenance = 11
+
+[contributors.abbaspeppo]
+total = 19
+first_seen = 2026-09-08
+last_seen = 2026-09-30
+
+[contributors.abbaspeppo.kinds]
+code = 8
+spec = 11
+
+[contributors.abbaspeppo.repos.dristi-be]
+code = 8
+spec = 11
 
 [contributors.twiddlededoo]
 total = 17

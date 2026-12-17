@@ -1,0 +1,36 @@
+period = "week"
+key = "2026-W34"
+start = 2026-08-17
+end = 2026-08-23
+days_collected = 7
+
+[totals]
+code = 41
+spec = 31
+doc = 9
+
+[contributors.abhiramrajilan]
+total = 78
+first_seen = 2026-08-17
+last_seen = 2026-08-21
+
+[contributors.abhiramrajilan.kinds]
+code = 38
+spec = 31
+doc = 9
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 38
+spec = 31
+doc = 9
+
+[contributors.Mohitkhetrapal1234]
+total = 3
+first_seen = 2026-08-21
+last_seen = 2026-08-21
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 3
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 3

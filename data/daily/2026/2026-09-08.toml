@@ -1,0 +1,18 @@
+date = 2026-09-08
+timezone = "Asia/Kolkata"
+
+[contributors.abbaspeppo.dristi-be]
+code = 1
+
+[contributors.abdul-abbas-alam.dristi-be]
+pr = 1
+
+[contributors.abhiramrajilan.dristi-fe-develop]
+code = 7
+
+[contributors.neer-ideasbeforenoon.dristi-fe-develop]
+spec = 1
+code = 2
+
+[contributors.thejeshgn.dristi-be]
+spec = 3

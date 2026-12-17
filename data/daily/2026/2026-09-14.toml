@@ -1,0 +1,12 @@
+date = 2026-09-14
+timezone = "Asia/Kolkata"
+
+[contributors.abhiramrajilan.dristi-fe-develop]
+code = 12
+
+[contributors.thejeshgn.dristi-be]
+spec = 3
+code = 3
+issue = 2
+pr = 3
+maintenance = 4

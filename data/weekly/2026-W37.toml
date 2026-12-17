@@ -1,0 +1,128 @@
+period = "week"
+key = "2026-W37"
+start = 2026-09-07
+end = 2026-09-13
+days_collected = 7
+
+[totals]
+code = 88
+pr = 6
+spec = 57
+doc = 13
+response = 2
+review = 1
+maintenance = 1
+
+[contributors.abhiramrajilan]
+total = 106
+first_seen = 2026-09-07
+last_seen = 2026-09-12
+
+[contributors.abhiramrajilan.kinds]
+code = 59
+spec = 41
+doc = 6
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 59
+spec = 41
+doc = 6
+
+[contributors.thejeshgn]
+total = 22
+first_seen = 2026-09-08
+last_seen = 2026-09-12
+
+[contributors.thejeshgn.kinds]
+code = 6
+pr = 2
+spec = 11
+doc = 1
+response = 1
+maintenance = 1
+
+[contributors.thejeshgn.repos.dristi-be]
+code = 6
+pr = 2
+spec = 11
+doc = 1
+response = 1
+maintenance = 1
+
+[contributors.neer-ideasbeforenoon]
+total = 21
+first_seen = 2026-09-07
+last_seen = 2026-09-13
+
+[contributors.neer-ideasbeforenoon.kinds]
+code = 12
+spec = 4
+doc = 5
+
+[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
+code = 12
+spec = 4
+doc = 5
+
+[contributors.Mohitkhetrapal1234]
+total = 9
+first_seen = 2026-09-09
+last_seen = 2026-09-11
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 8
+spec = 1
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 8
+spec = 1
+
+[contributors.abbaspeppo]
+total = 3
+first_seen = 2026-09-08
+last_seen = 2026-09-10
+
+[contributors.abbaspeppo.kinds]
+code = 3
+
+[contributors.abbaspeppo.repos.dristi-be]
+code = 3
+
+[contributors.abdul-abbas-alam]
+total = 3
+first_seen = 2026-09-08
+last_seen = 2026-09-11
+
+[contributors.abdul-abbas-alam.kinds]
+pr = 2
+response = 1
+
+[contributors.abdul-abbas-alam.repos.dristi-be]
+pr = 2
+response = 1
+
+[contributors.nishika26]
+total = 3
+first_seen = 2026-09-10
+last_seen = 2026-09-11
+
+[contributors.nishika26.kinds]
+pr = 1
+doc = 1
+review = 1
+
+[contributors.nishika26.repos.dristi-be]
+pr = 1
+doc = 1
+review = 1
+
+[contributors.devratdave]
+total = 1
+first_seen = 2026-09-11
+last_seen = 2026-09-11
+
+[contributors.devratdave.kinds]
+pr = 1
+
+[contributors.devratdave.repos.dristi-be]
+pr = 1
