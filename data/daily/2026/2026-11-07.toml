@@ -1,0 +1,10 @@
+date = 2026-11-07
+timezone = "Asia/Kolkata"
+
+[contributors.thejeshgn.dristi-be]
+spec = 1
+pr = 1
+issue = 4
+
+[contributors.thejeshgn.dristi-fe-develop]
+pr = 1

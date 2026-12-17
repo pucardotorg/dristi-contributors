@@ -281,7 +281,7 @@ def cmd_collect(args, cfg) -> None:
     start = dt.datetime.combine(since, dt.time.min, tz)
     end = dt.datetime.combine(until + dt.timedelta(days=1), dt.time.min, tz)
 
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or os.environ.get("GH_UMA_READ_ONLY")
     gh = None if args.no_api else GitHub(token)
     ledger = Ledger(tz, since, until, cfg.get("ignore", []))
     kinds_cfg = cfg.get("kinds", {})

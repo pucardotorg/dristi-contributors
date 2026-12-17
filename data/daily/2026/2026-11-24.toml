@@ -1,0 +1,43 @@
+date = 2026-11-24
+timezone = "Asia/Kolkata"
+
+[contributors.abdul-abbas-alam.dristi-be]
+doc = 1
+code = 2
+spec = 1
+review = 5
+response = 2
+
+[contributors.anshumanth.dristi-fe-develop]
+response = 1
+
+[contributors.Ashish-94.dristi-fe-develop]
+pr = 1
+
+[contributors.ashishbeehyv.dristi-fe-develop]
+code = 6
+
+[contributors.devratdave.dristi-be]
+pr = 1
+issue = 1
+
+[contributors.Hemadri-Chinna.dristi-be]
+spec = 3
+
+[contributors.nishika26.dristi-be]
+issue = 1
+
+[contributors.nishika26.dristi-fe-develop]
+review = 3
+
+[contributors.poojaatpucar.dristi-be]
+doc = 1
+code = 1
+pr = 1
+
+[contributors.thejeshgn.dristi-be]
+maintenance = 4
+response = 3
+
+[contributors.thejeshgn.dristi-fe-develop]
+maintenance = 4

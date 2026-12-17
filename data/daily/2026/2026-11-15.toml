@@ -1,0 +1,10 @@
+date = 2026-11-15
+timezone = "Asia/Kolkata"
+
+[contributors.abdul-abbas-alam.dristi-be]
+code = 1
+
+[contributors.devratdave.dristi-be]
+code = 4
+spec = 1
+pr = 1
