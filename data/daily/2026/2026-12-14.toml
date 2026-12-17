@@ -2,9 +2,9 @@ date = 2026-12-14
 timezone = "Asia/Kolkata"
 
 [contributors.abdul-abbas-alam.dristi-be]
-doc = 1
-code = 1
 spec = 1
+code = 1
+doc = 1
 review = 20
 response = 1
 
@@ -17,16 +17,16 @@ code = 1
 review = 3
 
 [contributors.ashishbeehyv.dristi-fe-develop]
-doc = 1
 code = 1
+doc = 1
 prd = 1
 maintenance = 1
 review = 1
 
 [contributors.devratdave.dristi-be]
-doc = 1
-code = 1
 spec = 1
+code = 1
+doc = 1
 review = 3
 
 [contributors.Hemadri-Chinna.dristi-be]

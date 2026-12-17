@@ -1,145 +1,69 @@
 period = "all"
 key = "all-time"
-start = 2026-11-01
+start = 2026-12-09
 end = 2026-12-16
-days_collected = 46
+days_collected = 8
 
 [totals]
-code = 415
-pr = 198
-prd = 6
-spec = 197
-doc = 116
-issue = 281
-response = 128
-review = 309
-maintenance = 257
+code = 73
+pr = 59
+prd = 2
+spec = 18
+doc = 15
+issue = 44
+response = 18
+review = 83
+maintenance = 74
 
 [contributors.thejeshgn]
-total = 397
-first_seen = 2026-11-03
+total = 74
+first_seen = 2026-12-09
 last_seen = 2026-12-16
 
 [contributors.thejeshgn.kinds]
-code = 11
-pr = 16
-spec = 18
-doc = 11
-issue = 100
-response = 21
-review = 8
-maintenance = 212
+code = 3
+pr = 3
+doc = 1
+issue = 12
+review = 1
+maintenance = 54
 
 [contributors.thejeshgn.repos.dristi-be]
-code = 10
-pr = 12
-spec = 18
-doc = 11
-issue = 88
-response = 16
-review = 5
-maintenance = 151
+code = 2
+pr = 1
+doc = 1
+issue = 9
+maintenance = 28
 
 [contributors.thejeshgn.repos.dristi-fe-develop]
 code = 1
-pr = 4
-issue = 12
-response = 5
-review = 3
-maintenance = 61
-
-[contributors.nishika26]
-total = 292
-first_seen = 2026-11-02
-last_seen = 2026-12-16
-
-[contributors.nishika26.kinds]
-code = 61
-pr = 28
-prd = 2
-spec = 27
-doc = 14
-issue = 50
-response = 46
-review = 45
-maintenance = 19
-
-[contributors.nishika26.repos.dristi-be]
-code = 25
-pr = 12
-spec = 25
-doc = 4
-issue = 29
-response = 26
-review = 10
-maintenance = 10
-
-[contributors.nishika26.repos.dristi-fe-develop]
-code = 36
-pr = 16
-prd = 2
-spec = 2
-doc = 10
-issue = 21
-response = 20
-review = 35
-maintenance = 9
-
-[contributors.poojaatpucar]
-total = 269
-first_seen = 2026-11-02
-last_seen = 2026-12-15
-
-[contributors.poojaatpucar.kinds]
-code = 86
-pr = 37
-prd = 1
-spec = 59
-doc = 24
-issue = 35
-response = 1
-review = 26
-
-[contributors.poojaatpucar.repos.dristi-be]
-code = 83
-pr = 35
-prd = 1
-spec = 59
-doc = 22
-issue = 34
-response = 1
-review = 26
-
-[contributors.poojaatpucar.repos.dristi-fe-develop]
-code = 3
 pr = 2
-doc = 2
-issue = 1
+issue = 3
+review = 1
+maintenance = 26
 
 [contributors.abdul-abbas-alam]
-total = 264
-first_seen = 2026-11-02
+total = 54
+first_seen = 2026-12-09
 last_seen = 2026-12-16
 
 [contributors.abdul-abbas-alam.kinds]
-code = 39
-pr = 23
-spec = 35
-doc = 16
-issue = 27
-response = 12
-review = 111
-maintenance = 1
+code = 3
+pr = 5
+spec = 2
+doc = 2
+issue = 2
+response = 5
+review = 35
 
 [contributors.abdul-abbas-alam.repos.dristi-be]
-code = 38
-pr = 22
-spec = 35
-doc = 16
-issue = 26
-response = 12
-review = 110
-maintenance = 1
+code = 2
+pr = 4
+spec = 2
+doc = 2
+issue = 1
+response = 5
+review = 34
 
 [contributors.abdul-abbas-alam.repos.dristi-fe-develop]
 code = 1
@@ -147,28 +71,110 @@ pr = 1
 issue = 1
 review = 1
 
+[contributors.nishika26]
+total = 54
+first_seen = 2026-12-09
+last_seen = 2026-12-16
+
+[contributors.nishika26.kinds]
+code = 12
+pr = 9
+spec = 1
+doc = 3
+issue = 13
+response = 5
+review = 9
+maintenance = 2
+
+[contributors.nishika26.repos.dristi-be]
+code = 2
+pr = 3
+spec = 1
+doc = 1
+issue = 7
+response = 2
+review = 1
+
+[contributors.nishika26.repos.dristi-fe-develop]
+code = 10
+pr = 6
+doc = 2
+issue = 6
+response = 3
+review = 8
+maintenance = 2
+
+[contributors.poojaatpucar]
+total = 50
+first_seen = 2026-12-09
+last_seen = 2026-12-15
+
+[contributors.poojaatpucar.kinds]
+code = 19
+pr = 9
+spec = 11
+doc = 6
+issue = 1
+review = 4
+
+[contributors.poojaatpucar.repos.dristi-be]
+code = 19
+pr = 9
+spec = 11
+doc = 6
+issue = 1
+review = 4
+
+[contributors.ashishbeehyv]
+total = 43
+first_seen = 2026-12-10
+last_seen = 2026-12-16
+
+[contributors.ashishbeehyv.kinds]
+code = 24
+pr = 3
+prd = 1
+doc = 1
+issue = 7
+response = 2
+review = 3
+maintenance = 2
+
+[contributors.ashishbeehyv.repos.dristi-be]
+issue = 2
+
+[contributors.ashishbeehyv.repos.dristi-fe-develop]
+code = 24
+pr = 3
+prd = 1
+doc = 1
+issue = 5
+response = 2
+review = 3
+maintenance = 2
+
 [contributors.devratdave]
-total = 225
-first_seen = 2026-11-02
+total = 39
+first_seen = 2026-12-09
 last_seen = 2026-12-16
 
 [contributors.devratdave.kinds]
-code = 57
-pr = 20
-spec = 44
-doc = 16
-issue = 20
-response = 4
-review = 64
+code = 5
+pr = 7
+spec = 4
+doc = 2
+issue = 5
+response = 2
+review = 14
 
 [contributors.devratdave.repos.dristi-be]
-code = 56
-pr = 19
-spec = 44
-doc = 15
-issue = 19
-response = 4
-review = 64
+code = 4
+pr = 6
+spec = 4
+doc = 1
+issue = 4
+response = 2
+review = 14
 
 [contributors.devratdave.repos.dristi-fe-develop]
 code = 1
@@ -176,188 +182,80 @@ pr = 1
 doc = 1
 issue = 1
 
-[contributors.ashishbeehyv]
-total = 118
-first_seen = 2026-11-02
-last_seen = 2026-12-16
-
-[contributors.ashishbeehyv.kinds]
-code = 68
-pr = 14
-prd = 1
-doc = 1
-issue = 14
-response = 4
-review = 8
-maintenance = 8
-
-[contributors.ashishbeehyv.repos.dristi-be]
-issue = 3
-response = 1
-
-[contributors.ashishbeehyv.repos.dristi-fe-develop]
-code = 68
-pr = 14
-prd = 1
-doc = 1
-issue = 11
-response = 3
-review = 8
-maintenance = 8
-
-[contributors.mohammedabbas27]
-total = 94
-first_seen = 2026-11-11
-last_seen = 2026-12-03
-
-[contributors.mohammedabbas27.kinds]
-code = 60
-pr = 3
-prd = 1
-doc = 23
-issue = 6
-maintenance = 1
-
-[contributors.mohammedabbas27.repos.dristi-fe-develop]
-code = 60
-pr = 3
-prd = 1
-doc = 23
-issue = 6
-maintenance = 1
-
 [contributors.Ashish-94]
-total = 80
-first_seen = 2026-11-14
+total = 31
+first_seen = 2026-12-09
 last_seen = 2026-12-16
 
 [contributors.Ashish-94.kinds]
-code = 7
-pr = 16
-issue = 15
-response = 7
-review = 35
-
-[contributors.Ashish-94.repos.dristi-be]
-issue = 3
-response = 1
-review = 8
+code = 5
+pr = 7
+issue = 2
+response = 2
+review = 15
 
 [contributors.Ashish-94.repos.dristi-fe-develop]
-code = 7
-pr = 16
-issue = 12
-response = 6
-review = 27
-
-[contributors.Hemadri-Chinna]
-total = 64
-first_seen = 2026-11-04
-last_seen = 2026-12-14
-
-[contributors.Hemadri-Chinna.kinds]
-code = 13
-pr = 10
-spec = 9
-doc = 9
+code = 5
+pr = 7
 issue = 2
-response = 11
-review = 10
-
-[contributors.Hemadri-Chinna.repos.dristi-be]
-code = 13
-pr = 10
-spec = 9
-doc = 9
-issue = 2
-response = 11
-review = 10
+response = 2
+review = 15
 
 [contributors.abhiramrajilan]
-total = 32
-first_seen = 2026-11-19
+total = 14
+first_seen = 2026-12-09
 last_seen = 2026-12-16
 
 [contributors.abhiramrajilan.kinds]
-code = 8
-pr = 14
+code = 2
+pr = 7
 prd = 1
-doc = 2
-response = 4
+response = 1
 maintenance = 3
 
 [contributors.abhiramrajilan.repos.dristi-fe-develop]
-code = 8
-pr = 14
+code = 2
+pr = 7
 prd = 1
-doc = 2
-response = 4
+response = 1
 maintenance = 3
 
 [contributors.mohitkhetrapalwork]
-total = 22
-first_seen = 2026-11-30
+total = 14
+first_seen = 2026-12-16
 last_seen = 2026-12-16
 
 [contributors.mohitkhetrapalwork.kinds]
-pr = 11
+pr = 3
 maintenance = 11
 
 [contributors.mohitkhetrapalwork.repos.dristi-fe-develop]
-pr = 11
+pr = 3
 maintenance = 11
 
 [contributors.neer-ideasbeforenoon]
-total = 16
-first_seen = 2026-11-02
+total = 6
+first_seen = 2026-12-09
 last_seen = 2026-12-16
 
 [contributors.neer-ideasbeforenoon.kinds]
-code = 5
-pr = 5
-spec = 4
+pr = 4
 maintenance = 2
 
 [contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
-code = 5
-pr = 5
-spec = 4
+pr = 4
 maintenance = 2
 
-[contributors.twiddlededoo]
-total = 16
-first_seen = 2026-11-03
-last_seen = 2026-12-10
+[contributors.Hemadri-Chinna]
+total = 2
+first_seen = 2026-12-09
+last_seen = 2026-12-14
 
-[contributors.twiddlededoo.kinds]
-pr = 1
-spec = 1
-issue = 11
-response = 3
+[contributors.Hemadri-Chinna.kinds]
+pr = 2
 
-[contributors.twiddlededoo.repos.dristi-be]
-issue = 7
-response = 2
-
-[contributors.twiddlededoo.repos.dristi-fe-develop]
-pr = 1
-spec = 1
-issue = 4
-response = 1
-
-[contributors.anshumanth]
-total = 14
-first_seen = 2026-11-11
-last_seen = 2026-12-10
-
-[contributors.anshumanth.kinds]
-response = 14
-
-[contributors.anshumanth.repos.dristi-be]
-response = 2
-
-[contributors.anshumanth.repos.dristi-fe-develop]
-response = 12
+[contributors.Hemadri-Chinna.repos.dristi-be]
+pr = 2
 
 [contributors.Poojahprabhu]
 total = 2
@@ -370,16 +268,27 @@ review = 2
 [contributors.Poojahprabhu.repos.dristi-be]
 review = 2
 
-[contributors.hemanth-beehyv]
+[contributors.anshumanth]
 total = 1
-first_seen = 2026-11-30
-last_seen = 2026-11-30
+first_seen = 2026-12-10
+last_seen = 2026-12-10
 
-[contributors.hemanth-beehyv.kinds]
+[contributors.anshumanth.kinds]
 response = 1
 
-[contributors.hemanth-beehyv.repos.dristi-be]
+[contributors.anshumanth.repos.dristi-fe-develop]
 response = 1
+
+[contributors.twiddlededoo]
+total = 1
+first_seen = 2026-12-10
+last_seen = 2026-12-10
+
+[contributors.twiddlededoo.kinds]
+issue = 1
+
+[contributors.twiddlededoo.repos.dristi-be]
+issue = 1
 
 [contributors.zara-dias]
 total = 1

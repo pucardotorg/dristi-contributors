@@ -34,9 +34,9 @@ issue = 1
 pr = 1
 
 [contributors.poojaatpucar.dristi-be]
-doc = 1
-code = 2
 spec = 2
+code = 2
+doc = 1
 pr = 2
 issue = 1
 review = 1
