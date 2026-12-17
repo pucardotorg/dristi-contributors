@@ -1,0 +1,32 @@
+# Contributors page configuration.
+# Days are bucketed in this timezone.
+timezone = "Asia/Kolkata"
+
+# Repositories to track (owner/name). The short name (after the slash) is used in the data files.
+repos = ["pucardotorg/dristi-be", "pucardotorg/dristi-fe-develop"]
+
+# Logins to skip. Anything ending in [bot] is always skipped.
+ignore = ["ghost"]
+
+# A commit is classified by the files it touches. Each file goes to the first kind whose
+# paths match (prd, then spec, then doc); anything unmatched is code. A commit counts once
+# per kind it touches. Patterns use fnmatch, where * also matches "/".
+# Issues/PRs carrying one of the labels also give their author that kind.
+[kinds.prd]
+paths = ["PRDs/*", "docs/product/*"]
+labels = ["prd", "product"]
+
+[kinds.spec]
+paths = ["spec/*", "specs/*", "docs/design/*", "docs/sequence-diagrams/*"]
+labels = ["spec", "rfc", "design"]
+
+[kinds.doc]
+paths = ["docs/*", "*.md", "*.mdx", "*.rst"]
+labels = ["documentation", "docs"]
+
+# Contributions that don't show up in the repos (funding, talks, design reviews, field testing…).
+# They appear on the all-time page. kind can be any kind listed in scripts/contrib.py KINDS.
+# [[manual]]
+# login = "someone"
+# kind = "support"
+# note = "Hosted the user-testing sessions at the district court"

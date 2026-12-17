@@ -1,0 +1,76 @@
+name: Contributors
+
+on:
+  schedule:
+    - cron: "43 20 * * 0"   # Sunday 20:43 UTC = Monday 02:13 IST
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Backfill from (YYYY-MM-DD). Blank = last 8 days."
+        required: false
+      until:
+        description: "Backfill to (YYYY-MM-DD). Blank = yesterday."
+        required: false
+
+permissions:
+  contents: write   # commit data/
+  pages: write
+  id-token: write
+
+concurrency:
+  group: contributors
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Collect activity into daily TOML
+        env:
+          # The built-in token can read public repos. For private repos, or a long backfill
+          # (the built-in token is limited to 1,000 API calls an hour), add a fine-grained
+          # PAT with read access to the tracked repos as the CONTRIB_TOKEN secret.
+          GITHUB_TOKEN: ${{ secrets.CONTRIB_TOKEN || github.token }}
+          SINCE: ${{ inputs.since }}
+          UNTIL: ${{ inputs.until }}
+        run: |
+          uv run scripts/contrib.py collect ${SINCE:+--since "$SINCE"} ${UNTIL:+--until "$UNTIL"}
+
+      - name: Build weekly / monthly / all-time TOML
+        run: uv run scripts/contrib.py aggregate
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes"
+          else
+            git commit -m "data: contributors up to $(date -d yesterday +%F)"
+            git push
+          fi
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp -r site/. _site/
+          cp -r data _site/data
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

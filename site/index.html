@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DRISTI · Contributors</title>
+<style>
+  :root {
+    --bg: #faf9f6; --fg: #1d1c1a; --muted: #6b6963; --line: #e4e1da;
+    --card: #ffffff; --accent: #1f5f8b; --chip: #f0eee8; --chip-on: #1d1c1a; --chip-on-fg: #faf9f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151514; --fg: #ecebe7; --muted: #9a978f; --line: #2c2b28;
+      --card: #1c1c1a; --accent: #7db7e0; --chip: #26251f; --chip-on: #ecebe7; --chip-on-fg: #151514;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; letter-spacing: -.01em; }
+  .lede { color: var(--muted); margin: 0 0 2rem; max-width: 60ch; }
+  .controls { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; margin-bottom: 1rem; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .seg button { border: 0; background: transparent; color: var(--fg); padding: .4rem .9rem; font: inherit; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--chip-on); color: var(--chip-on-fg); }
+  select { font: inherit; padding: .35rem .6rem; border-radius: 8px; border: 1px solid var(--line);
+           background: var(--card); color: var(--fg); }
+  .kinds { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.5rem; }
+  .kind { border: 1px solid transparent; background: var(--chip); color: var(--fg); border-radius: 999px;
+          padding: .3rem .75rem; font: inherit; font-size: .9rem; cursor: pointer; }
+  .kind[aria-pressed="true"] { background: var(--chip-on); color: var(--chip-on-fg); }
+  .kind .n { color: var(--muted); margin-left: .3rem; font-variant-numeric: tabular-nums; }
+  .kind[aria-pressed="true"] .n { color: inherit; opacity: .7; }
+  .summary { color: var(--muted); font-size: .9rem; margin-bottom: 1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .9rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1rem;
+          display: grid; grid-template-columns: 56px 1fr; gap: .25rem .85rem; align-items: start; }
+  .card img { width: 56px; height: 56px; border-radius: 50%; grid-row: span 3; background: var(--chip); }
+  .card a.name { color: var(--fg); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+  .card a.name:hover { color: var(--accent); }
+  .login { color: var(--muted); font-size: .85rem; }
+  .badges { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .35rem; }
+  .badge { font-size: .8rem; background: var(--chip); border-radius: 6px; padding: .1rem .4rem;
+           font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .notes { grid-column: 1 / -1; color: var(--muted); font-size: .85rem; margin: .4rem 0 0; }
+  .empty { color: var(--muted); padding: 2rem 0; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+  footer a { color: inherit; }
+  dl.legend { display: grid; grid-template-columns: auto 1fr; gap: .2rem .75rem; margin: .75rem 0 0; }
+  dl.legend dd { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Contributors</h1>
+  <p class="lede">Everyone who builds DRISTI — code, PRDs, specs, issues, reviews, answers and support — counted from the repositories, refreshed every week.</p>
+
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Period">
+      <button data-period="all">All time</button>
+      <button data-period="month">Month</button>
+      <button data-period="week">Week</button>
+    </div>
+    <select id="key" aria-label="Which month or week" hidden></select>
+    <select id="repo" aria-label="Repository"><option value="">All repositories</option></select>
+  </div>
+  <div class="kinds" id="kinds" role="group" aria-label="Contribution type"></div>
+  <div class="summary" id="summary"></div>
+  <div class="grid" id="grid"></div>
+
+  <footer>
+    <div id="updated"></div>
+    <dl class="legend" id="legend"></dl>
+  </footer>
+</main>
+
+<script type="module">
+import { parse } from "https://cdn.jsdelivr.net/npm/smol-toml@1/+esm";
+
+const $ = (s) => document.querySelector(s);
+const day = (v) => (v?.toISOString ? v.toISOString() : String(v ?? "")).slice(0, 10);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const load = async (p) => {
+  const r = await fetch(`data/${p}`, { cache: "no-cache" });
+  if (!r.ok) throw new Error(`${p}: ${r.status}`);
+  return parse(await r.text());
+};
+
+const index = await load("index.toml");
+const people = (await load("people.toml").catch(() => ({}))).people ?? {};
+const kinds = index.kinds;
+const state = { period: "all", key: "", repo: "", kind: "" };
+
+// #week/2026-W51 · #month/2026-12 · #all — optional ?repo=dristi-be&kind=review
+function readHash() {
+  const [path, query = ""] = location.hash.slice(1).split("?");
+  const [period, key] = path.split("/");
+  const q = new URLSearchParams(query);
+  state.period = ["all", "month", "week"].includes(period) ? period : "all";
+  state.key = key || "";
+  state.repo = q.get("repo") || "";
+  state.kind = q.get("kind") || "";
+}
+function writeHash() {
+  const q = new URLSearchParams();
+  if (state.repo) q.set("repo", state.repo);
+  if (state.kind) q.set("kind", state.kind);
+  const path = state.period === "all" ? "all" : `${state.period}/${state.key}`;
+  history.replaceState(null, "", `#${path}${q.size ? "?" + q : ""}`);
+}
+
+for (const name of Object.keys(index.repos)) $("#repo").add(new Option(name, name));
+$("#legend").innerHTML = Object.values(kinds)
+  .map((k) => `<dt>${k.emoji} ${esc(k.label)}</dt><dd>${esc(k.description)}</dd>`).join("");
+$("#updated").textContent = `Data up to ${day(index.latest_day)} (${index.timezone}) · refreshed ${day(index.generated_at)}`;
+
+function weekLabel(k) { return k.replace("-W", " · week "); }
+function monthLabel(k) {
+  const [y, m] = k.split("-").map(Number);
+  return new Date(y, m - 1, 1).toLocaleString(undefined, { month: "long", year: "numeric" });
+}
+
+async function render() {
+  const keys = state.period === "week" ? index.weeks : state.period === "month" ? index.months : [];
+  if (keys.length && !keys.includes(state.key)) state.key = keys[0];
+  const sel = $("#key");
+  sel.hidden = !keys.length;
+  sel.innerHTML = keys.map((k) => `<option value="${esc(k)}">${esc(state.period === "week" ? weekLabel(k) : monthLabel(k))}</option>`).join("");
+  sel.value = state.key;
+  $("#repo").value = state.repo;
+  document.querySelectorAll("[data-period]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.period === state.period));
+  writeHash();
+
+  const file = state.period === "all" ? "all-time.toml" : `${state.period === "week" ? "weekly" : "monthly"}/${state.key}.toml`;
+  let data;
+  try { data = await load(file); } catch { data = { contributors: {} }; }
+
+  // Counts per contributor, narrowed to one repo when chosen.
+  const rows = Object.entries(data.contributors ?? {}).map(([login, c]) => {
+    const counts = state.repo ? (c.repos?.[state.repo] ?? {}) : (c.kinds ?? {});
+    const total = Object.values(counts).reduce((a, b) => a + b, 0);
+    return { login, counts, total, notes: c.notes ?? [] };
+  }).filter((r) => r.total > 0);
+
+  const totals = {};
+  for (const r of rows) for (const [k, n] of Object.entries(r.counts)) totals[k] = (totals[k] ?? 0) + n;
+  if (state.kind && !totals[state.kind]) state.kind = "";
+
+  $("#kinds").innerHTML = [`<button class="kind" data-kind="" aria-pressed="${!state.kind}">Everyone<span class="n">${rows.length}</span></button>`]
+    .concat(Object.entries(kinds).filter(([k]) => totals[k]).map(([k, v]) =>
+      `<button class="kind" data-kind="${k}" aria-pressed="${state.kind === k}" title="${esc(v.description)}">${v.emoji} ${esc(v.label)}<span class="n">${rows.filter((r) => r.counts[k]).length}</span></button>`))
+    .join("");
+
+  const shown = rows
+    .filter((r) => !state.kind || r.counts[state.kind])
+    .sort((a, b) => state.kind ? (b.counts[state.kind] - a.counts[state.kind]) || (b.total - a.total) : (b.total - a.total) || a.login.localeCompare(b.login));
+
+  const span = data.start ? `${day(data.start)} – ${day(data.end)}` : "";
+  $("#summary").textContent = shown.length
+    ? `${shown.length} contributor${shown.length === 1 ? "" : "s"}${span ? " · " + span : ""}`
+    : "";
+
+  $("#grid").innerHTML = shown.length ? shown.map((r) => {
+    const p = people[r.login] ?? {};
+    const url = p.url ?? `https://github.com/${r.login}`;
+    const badges = Object.entries(kinds).filter(([k]) => r.counts[k])
+      .map(([k, v]) => `<span class="badge" title="${esc(v.label)}">${v.emoji} ${r.counts[k]}</span>`).join("");
+    return `<article class="card">
+      <img src="https://github.com/${encodeURIComponent(r.login)}.png?size=112" alt="" loading="lazy">
+      <a class="name" href="${esc(url)}">${esc(p.name ?? r.login)}</a>
+      <span class="login">@${esc(r.login)}</span>
+      <div class="badges">${badges}</div>
+      ${r.notes.length ? `<p class="notes">${r.notes.map(esc).join(" · ")}</p>` : ""}
+    </article>`;
+  }).join("") : `<p class="empty">No contributions recorded for this selection.</p>`;
+}
+
+document.addEventListener("click", (e) => {
+  const p = e.target.closest("[data-period]");
+  if (p) { state.period = p.dataset.period; state.key = ""; render(); }
+  const k = e.target.closest("[data-kind]");
+  if (k) { state.kind = k.dataset.kind; render(); }
+});
+$("#key").addEventListener("change", (e) => { state.key = e.target.value; render(); });
+$("#repo").addEventListener("change", (e) => { state.repo = e.target.value; render(); });
+window.addEventListener("hashchange", () => { readHash(); render(); });
+
+readHash();
+render();
+</script>
+</body>
+</html>
