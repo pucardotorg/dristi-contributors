@@ -1,0 +1,275 @@
+period = "month"
+key = "2026-10"
+start = 2026-10-01
+end = 2026-10-31
+days_collected = 31
+
+[totals]
+code = 482
+pr = 48
+prd = 1
+spec = 156
+doc = 79
+issue = 69
+response = 34
+review = 90
+maintenance = 61
+
+[contributors.Mohitkhetrapal1234]
+total = 150
+first_seen = 2026-10-05
+last_seen = 2026-10-30
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 114
+spec = 22
+doc = 14
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 114
+spec = 22
+doc = 14
+
+[contributors.nishika26]
+total = 134
+first_seen = 2026-10-01
+last_seen = 2026-10-30
+
+[contributors.nishika26.kinds]
+code = 35
+pr = 14
+spec = 17
+doc = 17
+issue = 24
+response = 7
+review = 20
+
+[contributors.nishika26.repos.dristi-be]
+code = 30
+pr = 11
+spec = 16
+doc = 12
+issue = 20
+response = 6
+review = 15
+
+[contributors.nishika26.repos.dristi-fe-develop]
+code = 5
+pr = 3
+spec = 1
+doc = 5
+issue = 4
+response = 1
+review = 5
+
+[contributors.thejeshgn]
+total = 130
+first_seen = 2026-10-05
+last_seen = 2026-10-30
+
+[contributors.thejeshgn.kinds]
+code = 2
+pr = 3
+spec = 4
+doc = 6
+issue = 31
+response = 19
+review = 10
+maintenance = 55
+
+[contributors.thejeshgn.repos.dristi-be]
+pr = 2
+spec = 4
+doc = 3
+issue = 26
+response = 17
+review = 10
+maintenance = 48
+
+[contributors.thejeshgn.repos.dristi-fe-develop]
+code = 2
+pr = 1
+doc = 3
+issue = 5
+response = 2
+maintenance = 7
+
+[contributors.poojaatpucar]
+total = 127
+first_seen = 2026-10-06
+last_seen = 2026-10-29
+
+[contributors.poojaatpucar.kinds]
+code = 67
+pr = 4
+spec = 23
+doc = 5
+issue = 5
+response = 5
+review = 18
+
+[contributors.poojaatpucar.repos.dristi-be]
+code = 67
+pr = 4
+spec = 23
+doc = 5
+issue = 3
+response = 5
+review = 18
+
+[contributors.poojaatpucar.repos.dristi-fe-develop]
+issue = 2
+
+[contributors.abdul-abbas-alam]
+total = 100
+first_seen = 2026-10-01
+last_seen = 2026-10-30
+
+[contributors.abdul-abbas-alam.kinds]
+code = 16
+pr = 11
+spec = 23
+doc = 5
+issue = 6
+response = 1
+review = 34
+maintenance = 4
+
+[contributors.abdul-abbas-alam.repos.dristi-be]
+code = 16
+pr = 11
+spec = 23
+doc = 5
+issue = 6
+response = 1
+review = 34
+maintenance = 4
+
+[contributors.varun-heman]
+total = 95
+first_seen = 2026-10-20
+last_seen = 2026-10-20
+
+[contributors.varun-heman.kinds]
+code = 59
+spec = 23
+doc = 13
+
+[contributors.varun-heman.repos.dristi-fe-develop]
+code = 59
+spec = 23
+doc = 13
+
+[contributors.abhiramrajilan]
+total = 88
+first_seen = 2026-10-06
+last_seen = 2026-10-28
+
+[contributors.abhiramrajilan.kinds]
+code = 81
+prd = 1
+spec = 5
+doc = 1
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 81
+prd = 1
+spec = 5
+doc = 1
+
+[contributors.devratdave]
+total = 87
+first_seen = 2026-10-05
+last_seen = 2026-10-30
+
+[contributors.devratdave.kinds]
+code = 36
+pr = 10
+spec = 17
+doc = 10
+issue = 3
+response = 1
+review = 8
+maintenance = 2
+
+[contributors.devratdave.repos.dristi-be]
+code = 34
+pr = 9
+spec = 17
+doc = 9
+issue = 3
+response = 1
+review = 8
+maintenance = 2
+
+[contributors.devratdave.repos.dristi-fe-develop]
+code = 2
+pr = 1
+doc = 1
+
+[contributors.neer-ideasbeforenoon]
+total = 55
+first_seen = 2026-10-06
+last_seen = 2026-10-30
+
+[contributors.neer-ideasbeforenoon.kinds]
+code = 36
+spec = 19
+
+[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
+code = 36
+spec = 19
+
+[contributors.ashishbeehyv]
+total = 41
+first_seen = 2026-10-14
+last_seen = 2026-10-30
+
+[contributors.ashishbeehyv.kinds]
+code = 33
+pr = 1
+doc = 7
+
+[contributors.ashishbeehyv.repos.dristi-fe-develop]
+code = 33
+pr = 1
+doc = 7
+
+[contributors.Hemadri-Chinna]
+total = 11
+first_seen = 2026-10-15
+last_seen = 2026-10-30
+
+[contributors.Hemadri-Chinna.kinds]
+code = 3
+pr = 4
+spec = 3
+doc = 1
+
+[contributors.Hemadri-Chinna.repos.dristi-be]
+code = 3
+pr = 4
+spec = 3
+doc = 1
+
+[contributors.anshumanth]
+total = 1
+first_seen = 2026-10-29
+last_seen = 2026-10-29
+
+[contributors.anshumanth.kinds]
+response = 1
+
+[contributors.anshumanth.repos.dristi-fe-develop]
+response = 1
+
+[contributors.twiddlededoo]
+total = 1
+first_seen = 2026-10-04
+last_seen = 2026-10-04
+
+[contributors.twiddlededoo.kinds]
+pr = 1
+
+[contributors.twiddlededoo.repos.dristi-be]
+pr = 1

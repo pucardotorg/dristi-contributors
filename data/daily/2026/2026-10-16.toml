@@ -1,0 +1,16 @@
+date = 2026-10-16
+timezone = "Asia/Kolkata"
+
+[contributors.ashishbeehyv.dristi-fe-develop]
+doc = 2
+code = 2
+
+[contributors.nishika26.dristi-be]
+spec = 2
+code = 2
+
+[contributors.poojaatpucar.dristi-be]
+review = 3
+
+[contributors.poojaatpucar.dristi-fe-develop]
+issue = 1

@@ -1,0 +1,45 @@
+period = "week"
+key = "2026-W40"
+start = 2026-09-28
+end = 2026-10-04
+days_collected = 4
+
+[totals]
+pr = 4
+spec = 4
+issue = 6
+
+[contributors.abdul-abbas-alam]
+total = 7
+first_seen = 2026-10-01
+last_seen = 2026-10-02
+
+[contributors.abdul-abbas-alam.kinds]
+pr = 3
+spec = 4
+
+[contributors.abdul-abbas-alam.repos.dristi-be]
+pr = 3
+spec = 4
+
+[contributors.nishika26]
+total = 6
+first_seen = 2026-10-01
+last_seen = 2026-10-01
+
+[contributors.nishika26.kinds]
+issue = 6
+
+[contributors.nishika26.repos.dristi-be]
+issue = 6
+
+[contributors.twiddlededoo]
+total = 1
+first_seen = 2026-10-04
+last_seen = 2026-10-04
+
+[contributors.twiddlededoo.kinds]
+pr = 1
+
+[contributors.twiddlededoo.repos.dristi-be]
+pr = 1

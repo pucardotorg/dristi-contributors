@@ -1,0 +1,164 @@
+period = "week"
+key = "2026-W41"
+start = 2026-10-05
+end = 2026-10-11
+days_collected = 7
+
+[totals]
+code = 108
+pr = 14
+spec = 25
+doc = 16
+issue = 23
+response = 6
+review = 9
+maintenance = 20
+
+[contributors.thejeshgn]
+total = 47
+first_seen = 2026-10-05
+last_seen = 2026-10-09
+
+[contributors.thejeshgn.kinds]
+spec = 2
+doc = 1
+issue = 14
+response = 5
+review = 6
+maintenance = 19
+
+[contributors.thejeshgn.repos.dristi-be]
+spec = 2
+issue = 12
+response = 5
+review = 6
+maintenance = 18
+
+[contributors.thejeshgn.repos.dristi-fe-develop]
+doc = 1
+issue = 2
+maintenance = 1
+
+[contributors.devratdave]
+total = 34
+first_seen = 2026-10-05
+last_seen = 2026-10-08
+
+[contributors.devratdave.kinds]
+code = 22
+pr = 5
+spec = 2
+doc = 4
+maintenance = 1
+
+[contributors.devratdave.repos.dristi-be]
+code = 20
+pr = 4
+spec = 2
+doc = 3
+maintenance = 1
+
+[contributors.devratdave.repos.dristi-fe-develop]
+code = 2
+pr = 1
+doc = 1
+
+[contributors.poojaatpucar]
+total = 28
+first_seen = 2026-10-06
+last_seen = 2026-10-09
+
+[contributors.poojaatpucar.kinds]
+code = 21
+pr = 1
+spec = 1
+doc = 4
+response = 1
+
+[contributors.poojaatpucar.repos.dristi-be]
+code = 21
+pr = 1
+spec = 1
+doc = 4
+response = 1
+
+[contributors.abhiramrajilan]
+total = 26
+first_seen = 2026-10-06
+last_seen = 2026-10-11
+
+[contributors.abhiramrajilan.kinds]
+code = 21
+spec = 4
+doc = 1
+
+[contributors.abhiramrajilan.repos.dristi-fe-develop]
+code = 21
+spec = 4
+doc = 1
+
+[contributors.nishika26]
+total = 26
+first_seen = 2026-10-05
+last_seen = 2026-10-09
+
+[contributors.nishika26.kinds]
+code = 6
+pr = 6
+spec = 3
+doc = 3
+issue = 8
+
+[contributors.nishika26.repos.dristi-be]
+code = 6
+pr = 6
+spec = 3
+doc = 3
+issue = 8
+
+[contributors.Mohitkhetrapal1234]
+total = 24
+first_seen = 2026-10-05
+last_seen = 2026-10-08
+
+[contributors.Mohitkhetrapal1234.kinds]
+code = 23
+spec = 1
+
+[contributors.Mohitkhetrapal1234.repos.dristi-fe-develop]
+code = 23
+spec = 1
+
+[contributors.abdul-abbas-alam]
+total = 21
+first_seen = 2026-10-05
+last_seen = 2026-10-09
+
+[contributors.abdul-abbas-alam.kinds]
+code = 6
+pr = 2
+spec = 6
+doc = 3
+issue = 1
+review = 3
+
+[contributors.abdul-abbas-alam.repos.dristi-be]
+code = 6
+pr = 2
+spec = 6
+doc = 3
+issue = 1
+review = 3
+
+[contributors.neer-ideasbeforenoon]
+total = 15
+first_seen = 2026-10-06
+last_seen = 2026-10-11
+
+[contributors.neer-ideasbeforenoon.kinds]
+code = 9
+spec = 6
+
+[contributors.neer-ideasbeforenoon.repos.dristi-fe-develop]
+code = 9
+spec = 6

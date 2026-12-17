@@ -1,0 +1,9 @@
+date = 2026-10-01
+timezone = "Asia/Kolkata"
+
+[contributors.abdul-abbas-alam.dristi-be]
+spec = 2
+pr = 1
+
+[contributors.nishika26.dristi-be]
+issue = 6
