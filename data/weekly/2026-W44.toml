@@ -1,0 +1,9 @@
+period = "week"
+key = "2026-W44"
+start = 2026-10-26
+end = 2026-11-01
+days_collected = 1
+
+[totals]
+
+[contributors]
